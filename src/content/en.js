@@ -1,8 +1,8 @@
 const en = {
   meta: {
-    title: "Olivier Repauzet Apprenticeship in data & statistics · Master's MAS, University of Bordeaux",
+    title: "Olivier Repauzet · Data & statistics job search · Bordeaux",
     description:
-      "Digital CV of Olivier Repauzet, Master's student in Applied Mathematics & Statistics (Image, Optimisation and Data Science track) at the University of Bordeaux, seeking a 2-year apprenticeship in statistics, data science and image processing.",
+      "Digital CV of Olivier Repauzet, graduate in Mathematical Engineering from the University of Bordeaux, seeking a role in statistics, data science and image processing.",
   },
 
   ui: {
@@ -31,12 +31,12 @@ const en = {
   },
 
   hero: {
-    status: "Seeking a 2-year apprenticeship · data & statistics · Bordeaux",
+    status: "Seeking a job · data & statistics · Bordeaux",
     firstName: "Olivier",
     lastName: "Repauzet",
     tagline: ["Model.", "Evaluate.", "Interpret."],
     pitch:
-      "Master's student in Applied Mathematics & Statistics at the University of Bordeaux (Image, Optimisation and Data Science track), I build models from data, assess how reliable they are and turn the results into useful conclusions, in Python and C++.",
+      "A graduate in Mathematical Engineering from the University of Bordeaux, I build models from data, assess how reliable they are and turn the results into useful conclusions, in Python and C++.",
     ctaPrimary: "Explore my projects",
     ctaSecondary: "Download CV",
     simCaption: "∂u/∂t = α Δu heat equation solved live",
@@ -49,17 +49,17 @@ const en = {
   metrics: [
     { id: "projects", label: "scientific and technical projects showcased on this site" },
     { id: "experience", value: 4, suffix: " years", label: "of professional experience on fixed-term and permanent contracts" },
-    { id: "master", value: "Master's", label: "Applied Mathematics & Statistics · IOD track · University of Bordeaux" },
-    { id: "apprenticeship", value: 2, suffix: " years", label: "apprenticeship sought, from 2026 to 2028" },
+    { id: "education", value: "BSc", label: "Mathematical Engineering · University of Bordeaux" },
+    { id: "availability", value: "Available", label: "for a role in statistics and data science" },
   ],
 
   profile: {
     kicker: "Profile",
     title: "An unconventional path, a rigorous method.",
     paragraphs: [
+      "I am looking for a permanent or fixed-term role where I can contribute to real-world projects in statistics, data science and image processing, and grow alongside an experienced team.",
+      "A graduate in Mathematical Engineering from the University of Bordeaux, I contributed to calibrating an ODE model of mitochondrial activity against experimental data.",
       "After studying pure mathematics at university, I chose pastry: a vocational diploma (CAP), a one-year specialisation, then chef de partie at Le 7, the restaurant of La Cité du Vin in Bordeaux. A craft built on precision, process and composure.",
-      "In 2025 I returned to mathematics through the applied route: a final-year Bachelor's in Mathematical Engineering at the University of Bordeaux, where our team calibrated an ODE model of mitochondrial activity against experimental data. From 2026 to 2028 I am taking the Master's in Applied Mathematics & Statistics, Image, Optimisation and Data Science track.",
-      "I am looking for a 2-year apprenticeship to contribute to real-world projects in statistics, data science and image processing, and to grow alongside an experienced team.",
     ],
     valuesTitle: "What I bring",
     values: [
@@ -82,8 +82,8 @@ const en = {
     factsTitle: "At a glance",
     facts: [
       { label: "Location", value: "Bordeaux · driving licence" },
-      { label: "Availability", value: "2‑year apprenticeship · 2026–2028" },
-      { label: "Education", value: "Master's MAS, IOD track · University of Bordeaux" },
+      { label: "Availability", value: "Available" },
+      { label: "Education", value: "BSc in Mathematical Engineering · University of Bordeaux" },
       { label: "Languages", value: "French (native) · English B1 · Spanish A2 · Japanese A1" },
     ],
     seekingTitle: "What I'm looking for",
@@ -100,15 +100,15 @@ const en = {
 
   education: {
     kicker: "Education",
-    title: "Statistics at the heart of my training.",
-    lead: "A Master's that combines statistics, optimisation and image processing: the toolkit of R&D in healthcare, optics and the environment.",
+    title: "Mathematical engineering for data.",
+    lead: "Applied mathematics, statistics and modelling put into practice with experimental data.",
     degree: {
-      period: "2026 2028 · apprenticeship",
-      title: "Master's in Applied Mathematics & Statistics",
-      track: "Image, Optimisation and Data Science track (IOD)",
+      period: "2020–2021",
+      title: "BSc in Mathematical Engineering",
+      track: "Applied mathematics, statistics and modelling",
       school: "University of Bordeaux",
       logoAlt: "University of Bordeaux logo",
-      text: "The IOD track, open to apprentices in both years, covers the statistical analysis of data, optimisation and the mathematics of image processing.",
+      text: "Project: calibrating an ODE model of mitochondrial activity using experimental data.",
     },
     coursesTitle: "Key courses",
     impactLabel: "At work:",
@@ -159,7 +159,7 @@ const en = {
 
     climate: {
       badge: "Statistics mini-project",
-      meta: "Personal project · 2026 · Météo-France open data",
+      meta: "Personal project · Météo-France open data",
       title: "80 years of temperatures in Bordeaux: measuring the warming",
       summary:
         "Quantifying the rise in temperatures at Bordeaux-Mérignac since 1946, testing its significance and measuring one concrete consequence: hot days. The statistical methods are hand-coded in Python, with no black box.",
@@ -249,7 +249,7 @@ const en = {
 
     featured: {
       badge: "Final-year Bachelor's project",
-      meta: "BSc Mathematics, final year (Mathematical Engineering) · University of Bordeaux · 2025–2026",
+      meta: "BSc in Mathematical Engineering · University of Bordeaux · 2020–2021",
       title: "Calibrating an ODE model of mitochondrial activity with a genetic algorithm",
       summary:
         "Reproducing the oxygen consumption measured on mitochondria with a nonlinear biophysical model (Bertram et al., 2006): transcribing the model, implementing it in C++, extending it to the ADP additions of the experimental protocol, then calibrating 30 parameters against 5 measurement series.",
@@ -482,20 +482,14 @@ const en = {
     lead: "A career change built step by step: bringing kitchen discipline to mathematics.",
     educationTitle: "Education",
     experienceTitle: "Work experience",
-    highlightTag: "Apprenticeship",
+    highlightTag: "Degree",
     education: [
       {
-        period: "2026 2028",
-        title: "Master's in Applied Mathematics & Statistics",
-        org: "University of Bordeaux · Image, Optimisation and Data Science track (IOD)",
-        details: ["Taken as an apprenticeship"],
-        highlight: true,
-      },
-      {
-        period: "2025 2026",
-        title: "BSc Mathematics, final year (Mathematical Engineering)",
+        period: "2020 2021",
+        title: "BSc in Mathematical Engineering",
         org: "University of Bordeaux",
         details: ["Project: calibrating a mitochondrial ODE model with a genetic algorithm"],
+        highlight: true,
       },
       {
         period: "2025",
@@ -570,8 +564,8 @@ const en = {
 
   contact: {
     kicker: "Contact",
-    title: "Looking to take on an apprentice?",
-    text: "Statistics, data science, image processing or modelling: I would be glad to discuss your projects and how I can contribute during my Master's (2026–2028).",
+    title: "Hiring for data or statistics roles?",
+    text: "Statistics, data science, image processing or modelling: I would be glad to discuss your projects and how I can contribute in a permanent or fixed-term role.",
     emailCta: "Send an email",
     copyEmail: "Copy address",
     copied: "Address copied",

@@ -1,8 +1,8 @@
 # CV numérique; Olivier Repauzet
 
-*English: bilingual (French/English) digital CV of Olivier Repauzet, Applied Mathematics & Statistics master's student at the University of Bordeaux, seeking a work-study apprenticeship; [view it in English](https://singekiller.github.io/Cv_internet/?lang=en); the documentation below is in French.*
+*English: bilingual (French/English) digital CV of Olivier Repauzet, a Mathematical Engineering graduate from the University of Bordeaux seeking a role in statistics and data science; [view it in English](https://singekiller.github.io/Cv_internet/?lang=en); the documentation below is in French.*
 
-CV numérique bilingue (français / anglais) d'Olivier Repauzet, étudiant en Master Mathématiques Appliquées & Statistique à l'Université de Bordeaux, en recherche d'alternance.
+CV numérique bilingue (français / anglais) d'Olivier Repauzet, diplômé d'une Licence 3 en ingénierie mathématique à l'Université de Bordeaux et en recherche d'emploi dans les domaines de la statistique et de la science des données.
 
 Site : <https://singekiller.github.io/Cv_internet/>
 

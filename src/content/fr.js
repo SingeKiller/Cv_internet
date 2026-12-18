@@ -1,8 +1,8 @@
 const fr = {
   meta: {
-    title: "Olivier Repauzet Alternance data & statistique · Master MAS, Université de Bordeaux",
+    title: "Olivier Repauzet · Recherche d'emploi en data & statistique · Bordeaux",
     description:
-      "CV numérique d'Olivier Repauzet, étudiant en Master Mathématiques appliquées, statistique (parcours Image, Optimisation et sciences des données) à l'Université de Bordeaux, à la recherche d'une alternance de 2 ans en statistique, science des données et traitement d'image.",
+      "CV numérique d'Olivier Repauzet, diplômé d'une Licence 3 en ingénierie mathématique à l'Université de Bordeaux et à la recherche d'un emploi en statistique, science des données et traitement d'image.",
   },
 
   ui: {
@@ -31,12 +31,12 @@ const fr = {
   },
 
   hero: {
-    status: "Recherche une alternance de 2 ans · data & statistique · Bordeaux",
+    status: "Recherche d'emplois, data & statistique · Bordeaux",
     firstName: "Olivier",
     lastName: "Repauzet",
     tagline: ["Modéliser.", "Évaluer.", "Interpréter."],
     pitch:
-      "Étudiant en Master Mathématiques appliquées, statistique à l'Université de Bordeaux (parcours Image, Optimisation et sciences des données), je construis des modèles à partir des données, j'évalue leur fiabilité et j'en tire des conclusions utiles, en Python et en C++.",
+      "Diplômé d'une Licence 3 en ingénierie mathématique à l'Université de Bordeaux, je construis des modèles à partir des données, j'évalue leur fiabilité et j'en tire des conclusions utiles, en Python et en C++.",
     ctaPrimary: "Découvrir mes projets",
     ctaSecondary: "Télécharger le CV",
     simCaption: "∂u/∂t = α Δu équation de la chaleur résolue en direct",
@@ -49,16 +49,16 @@ const fr = {
   metrics: [
     { id: "projects", label: "projets scientifiques et techniques réalisés" },
     { id: "experience", value: 4, suffix: " ans", label: "d'expérience professionnelle en CDD et CDI" },
-    { id: "master", value: "Master", label: "Mathématiques appliquées, statistique · parcours IOD · Université de Bordeaux" },
-    { id: "apprenticeship", value: 2, suffix: " ans", label: "d'alternance recherchés, de 2026 à 2028" },
+    { id: "education", value: "Licence 3", label: "Ingénierie mathématique · Université de Bordeaux" },
+    { id: "availability", value: "Disponible", label: "pour un poste en statistique et science des données" },
   ],
 
   profile: {
     kicker: "Profil",
     title: "Un parcours atypique, une méthode rigoureuse.",
     paragraphs: [
-      "Je recherche une alternance de 2 ans pour contribuer à des projets concrets en statistique, science des données et traitement d'image, et progresser au contact d'une équipe.",
-      "En 2025, je suis revenu aux mathématiques par la voie appliquée : Licence 3 Ingénierie mathématique à l'Université de Bordeaux, où nous avons calibré un modèle d'EDO de l'activité mitochondriale sur des données expérimentales. Je poursuis en Master Mathématiques appliquées, statistique, parcours Image, Optimisation et sciences des données, de 2026 à 2028.",
+      "Je recherche un CDI ou un CDD pour contribuer à des projets concrets en statistique, science des données et traitement d'image, et progresser au contact d'une équipe.",
+      "Diplômé d'une Licence 3 en ingénierie mathématique à l'Université de Bordeaux, j'y ai contribué à la calibration d'un modèle d'EDO de l'activité mitochondriale sur des données expérimentales.",
       "Par le passé j'ai effectué des études de mathématiques fondamentales à l'université de Bordeaux, j'ai éffectué en suivant reconversion professionelle et j'ai choisi la pâtisserie : CAP, mention complémentaire, puis chef de partie au restaurant Le 7 de La Cité du Vin. Un métier de précision, de processus et de sang-froid.",
     ],
     valuesTitle: "Ce que j'apporte",
@@ -82,8 +82,8 @@ const fr = {
     factsTitle: "En bref",
     facts: [
       { label: "Localisation", value: "Bordeaux · permis B" },
-      { label: "Disponibilité", value: "Alternance de 2 ans · 2026–2028" },
-      { label: "Formation", value: "Master MAS, parcours IOD · Université de Bordeaux" },
+      { label: "Disponibilité", value: "Disponible" },
+      { label: "Formation", value: "Licence 3 Ingénierie mathématique · Université de Bordeaux" },
       { label: "Langues", value: "Français (langue maternelle) · anglais B1 · espagnol A2 · japonais A1" },
     ],
     seekingTitle: "Ce que je recherche",
@@ -100,15 +100,15 @@ const fr = {
 
   education: {
     kicker: "Formation",
-    title: "La statistique au cœur de ma formation.",
-    lead: "Un Master qui associe statistique, optimisation et traitement d'image : les outils de la R&D en santé, en optique ou en environnement.",
+    title: "L'ingénierie mathématique au service des données.",
+    lead: "Une formation appliquée en mathématiques, statistique et modélisation, mise en pratique sur des données expérimentales.",
     degree: {
-      period: "2026 2028 · en alternance",
-      title: "Master Mathématiques appliquées, statistique",
-      track: "Parcours Image, Optimisation et sciences des données (IOD)",
+      period: "2020–2021",
+      title: "Licence 3 Ingénierie mathématique",
+      track: "Mathématiques appliquées, statistique et modélisation",
       school: "Université de Bordeaux",
       logoAlt: "Logo de l'Université de Bordeaux",
-      text: "Le parcours IOD, ouvert à l'alternance en M1 et en M2, forme à l'analyse statistique des données, à l'optimisation et aux mathématiques du traitement d'image.",
+      text: "Projet : calibration d'un modèle d'EDO de l'activité mitochondriale à partir de données expérimentales.",
     },
     coursesTitle: "Enseignements clés",
     impactLabel: "En entreprise :",
@@ -159,7 +159,7 @@ const fr = {
 
     climate: {
       badge: "Mini-projet statistique",
-      meta: "Projet personnel · 2026 · données ouvertes Météo-France",
+      meta: "Projet personnel · données ouvertes Météo-France",
       title: "80 ans de températures à Bordeaux : mesurer le réchauffement",
       summary:
         "Quantifier la hausse des températures à Bordeaux-Mérignac depuis 1946, tester sa significativité et en mesurer une conséquence concrète : les jours de forte chaleur. Les méthodes statistiques sont codées à la main en Python, sans boîte noire.",
@@ -249,7 +249,7 @@ const fr = {
 
     featured: {
       badge: "Projet de Licence 3",
-      meta: "Licence 3 Ingénierie mathématique · Université de Bordeaux · 2025–2026",
+      meta: "Licence 3 Ingénierie mathématique · Université de Bordeaux · 2020–2021",
       title: "Calibration d'un modèle d'EDO de l'activité mitochondriale par algorithme génétique",
       summary:
         "Reproduire la consommation d'oxygène mesurée sur des mitochondries à partir d'un modèle biophysique non linéaire (Bertram et al., 2006) : transcription du modèle, implémentation en C++, extension aux ajouts d'ADP du protocole expérimental, puis calibration de 30 paramètres sur 5 séries de mesures.",
@@ -482,20 +482,14 @@ const fr = {
     lead: "Une reconversion construite étape par étape : la rigueur de la cuisine au service des mathématiques.",
     educationTitle: "Formation",
     experienceTitle: "Expérience professionnelle",
-    highlightTag: "En alternance",
+    highlightTag: "Diplôme",
     education: [
       {
-        period: "2026 2028",
-        title: "Master Mathématiques appliquées, statistique",
-        org: "Université de Bordeaux · parcours Image, Optimisation et sciences des données (IOD)",
-        details: ["Formation suivie en alternance"],
-        highlight: true,
-      },
-      {
-        period: "2025 2026",
+        period: "2020 2021",
         title: "Licence 3 Ingénierie mathématique",
         org: "Université de Bordeaux",
         details: ["Projet : calibration d'un modèle d'EDO mitochondrial par algorithme génétique"],
+        highlight: true,
       },
       {
         period: "2025",
@@ -570,8 +564,8 @@ const fr = {
 
   contact: {
     kicker: "Contact",
-    title: "Vous recrutez un alternant ?",
-    text: "Statistique, science des données, traitement d'image ou modélisation : je serais ravi d'échanger sur vos projets et sur la façon dont je peux y contribuer pendant mon Master (2026–2028).",
+    title: "Vous recrutez en data et statistique ?",
+    text: "Statistique, science des données, traitement d'image ou modélisation : je serais ravi d'échanger sur vos projets et sur la façon dont je peux y contribuer en CDI ou en CDD.",
     emailCta: "Écrire un e-mail",
     copyEmail: "Copier l'adresse",
     copied: "Adresse copiée",

@@ -274,24 +274,10 @@
   color: transparent;
 }
 
-.metric--master .metric__number {
-  font-size: clamp(1.6rem, 2.7vw, 2.2rem);
-}
-
 .metric__suffix {
   margin-left: 0.14em;
   font-size: 0.6em;
   letter-spacing: -0.01em;
-}
-
-.metric__logo {
-  width: 40px;
-  height: 40px;
-  flex: none;
-  padding: 2px;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 0 0 1px var(--border);
 }
 
 .metric__label {

@@ -3,7 +3,7 @@ import { useI18n } from "../i18n/I18nProvider.jsx";
 import { usePrefersReducedMotion } from "../hooks/usePrefersReducedMotion.js";
 import { useInView } from "../hooks/useInView.js";
 import { useCountUp } from "../hooks/useCountUp.js";
-import { media, site } from "../content/site.js";
+import { site } from "../content/site.js";
 import HeatField from "./HeatField.jsx";
 import Icon from "./Icon.jsx";
 import "./Hero.css";
@@ -104,9 +104,6 @@ function Metric({ metric, projectCount }) {
   return (
     <li ref={ref} className={`metric metric--${metric.id}`}>
       <span className="metric__value" aria-hidden="true">
-        {metric.id === "master" && (
-          <img className="metric__logo" src={media.universityLogo} alt="" width="40" height="40" />
-        )}
         <span className="metric__number">
           {isNumber ? count : target}
           {suffix && <span className="metric__suffix">{suffix}</span>}
