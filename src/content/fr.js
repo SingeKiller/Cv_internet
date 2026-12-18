@@ -334,7 +334,10 @@ const fr = {
           perspectivesTitle: "Pistes d'amélioration",
           perspectives:
             "Régler les hyperparamètres (population, générations, mutation), réduire l'espace de recherche en fixant les paramètres peu influents, partir de meilleures initialisations.",
-          reportLink: "Lire le rapport (PDF, 15 pages)",
+          reportRequestLabel: "Demander le rapport par e-mail",
+          reportRequestSubject: "Demande du rapport du projet de calibration mitochondriale",
+          reportRequestBody:
+            "Bonjour,\n\nJe souhaiterais recevoir le rapport détaillé du projet de calibration mitochondriale.\n\nMerci par avance.",
           paperLink: "Article de Bertram et al. (2006)",
         },
       },
