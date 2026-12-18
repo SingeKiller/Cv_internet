@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { useI18n } from "../i18n/I18nProvider.jsx";
-import { links, media } from "../content/site.js";
+import { links, media, site } from "../content/site.js";
 import Reveal from "./Reveal.jsx";
 import Figure from "./Figure.jsx";
 import GeneticDemo from "./GeneticDemo.jsx";
@@ -189,6 +189,10 @@ export default function FeaturedProject({ onZoom }) {
   const { t } = useI18n();
   const f = t.projects.featured;
   const s = f.steps;
+  const reportRequestHref = `mailto:${site.email}?${new URLSearchParams({
+    subject: s.results.reportRequestSubject,
+    body: s.results.reportRequestBody,
+  })}`;
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(STEPS[0]);
   const tabRefs = useRef({});
@@ -392,9 +396,9 @@ export default function FeaturedProject({ onZoom }) {
               <h5 className="card-label">{s.results.perspectivesTitle}</h5>
               <p>{s.results.perspectives}</p>
               <div className="panel-links">
-                <a className="btn btn--primary btn--small" href={links.mitoReport} target="_blank" rel="noopener noreferrer">
-                  <Icon name="file" />
-                  {s.results.reportLink}
+                <a className="btn btn--primary btn--small" href={reportRequestHref}>
+                  <Icon name="mail" />
+                  {s.results.reportRequestLabel}
                 </a>
                 <a className="btn btn--ghost btn--small" href={links.bertramPaper} target="_blank" rel="noopener noreferrer">
                   <Icon name="external" />

@@ -334,7 +334,10 @@ const en = {
           perspectivesTitle: "Next steps",
           perspectives:
             "Tune the hyperparameters (population, generations, mutation), shrink the search space by fixing low-sensitivity parameters, start from better initial guesses.",
-          reportLink: "Read the report (PDF in French, 15 pages)",
+          reportRequestLabel: "Request the report by email",
+          reportRequestSubject: "Request for the mitochondrial calibration project report",
+          reportRequestBody:
+            "Hello,\n\nI would like to receive the detailed report for the mitochondrial calibration project.\n\nThank you.",
           paperLink: "Bertram et al. (2006) paper",
         },
       },

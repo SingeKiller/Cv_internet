@@ -13,7 +13,7 @@ Page unique : accueil, chiffres clés, profil, projets, compétences, parcours e
 - **Bilingue FR / EN** : sélecteur dans la barre de navigation, choix mémorisé (`localStorage`). À l'arrivée, la langue suit le paramètre `?lang=`, sinon le choix mémorisé, sinon la langue du navigateur (à défaut, l'anglais). En anglais, l'URL porte `?lang=en` : le lien se partage tel quel. Le titre et la description de la page suivent la langue.
 - **Thème clair / sombre** : suit le réglage du système jusqu'au premier choix, ensuite mémorisé ; appliqué avant le premier affichage, sans flash.
 - **En-tête animé** : l'écran d'accueil affiche l'équation de la chaleur 2D résolue en direct sur un `<canvas>` (différences finies, schéma explicite, laplacien à 5 points). Le survol ou un appui ajoute de la chaleur ; un bouton met la simulation en pause, et le calcul s'arrête quand la section est hors écran ou l'onglet masqué.
-- **Étude de cas** du projet de calibration d'un modèle EDO de l'activité mitochondriale : quatre onglets (Modéliser, Implémenter, Calibrer, Résultats), équations en MathML, figures agrandissables dans une fenêtre modale, lien vers le rapport PDF.
+- **Étude de cas** du projet de calibration d'un modèle EDO de l'activité mitochondriale : quatre onglets (Modéliser, Implémenter, Calibrer, Résultats), équations en MathML, figures agrandissables dans une fenêtre modale et bouton de demande du rapport par e-mail.
 - **Démo interactive de l'algorithme génétique** : réimplémentation JavaScript simplifiée, avec les réglages du projet, qui ajuste une sigmoïde à des mesures bruitées. Erreur (RMSE) suivie à chaque génération ; démarrage automatique à la première apparition, pause, nouveau tirage, affichage de la courbe réelle.
 - **Accessibilité** : lien d'évitement, navigation au clavier (onglets aux flèches et Début / Fin, Échap pour fermer le menu et la fenêtre modale), libellés ARIA. Avec `prefers-reduced-motion`, animations et transitions sont neutralisées, la simulation se fige sur une image et la démo ne démarre pas seule.
 - **Responsive** : mise en page adaptée du mobile au grand écran, menu repliable sur petit écran. Une feuille de style d'impression masque les éléments interactifs et affiche tous les onglets.
@@ -57,7 +57,7 @@ Cv_internet/
   - Typographie française : les espaces insécables (avant `: ; ! ? %`, à l'intérieur des guillemets « ») sont ajoutées automatiquement ; écrire des espaces normales dans `fr.js`.
   - `contact.references` donne le rôle des personnes listées dans `site.references`, dans le même ordre.
   - Dans `projects.others[].links`, `href` est un nom de lien (clé de `links` dans `site.js`, ou `repo`), pas une URL.
-- **Coordonnées, liens et médias** : `src/content/site.js` (e-mail, téléphone, GitHub, références, URL du dépôt, chemins du CV, du rapport, des figures et de la vidéo).
+- **Coordonnées, liens et médias** : `src/content/site.js` (e-mail, téléphone, GitHub, références, URL du dépôt, chemins du CV, des figures et de la vidéo).
 - **Fichiers** (PDF, images, vidéo) : `public/ressources/`. Les référencer dans `site.js` avec `asset("ressources/…")`, qui ajoute le préfixe `/Cv_internet/`. Pour remplacer le CV, écraser `public/ressources/CV_Olivier_Repauzet.pdf` en gardant ce nom.
 - **`index.html`** : titre, description, balises Open Graph, données JSON-LD et lien `<noscript>` vers le CV y sont écrits en dur ; ils ne sont pas générés depuis `src/content/` et se mettent à jour à la main.
 

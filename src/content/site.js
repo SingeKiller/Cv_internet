@@ -25,7 +25,6 @@ export const site = {
 };
 
 export const links = {
-  mitoReport: asset("ressources/rapport_calibration_mitochondrie.pdf"),
   bertramPaper: "https://www.math.fsu.edu/~bertram/papers/beta/simpleMK.pdf",
   heatAssignment: asset("ressources/edo_chaleur.pdf"),
   climateRepo: "https://github.com/SingeKiller/stats-climat-bordeaux",
