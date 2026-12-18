@@ -59,7 +59,7 @@ const fr = {
     paragraphs: [
       "Je recherche un CDI ou un CDD pour contribuer à des projets concrets en statistique, science des données et traitement d'image, et progresser au contact d'une équipe.",
       "Diplômé d'une Licence 3 en ingénierie mathématique à l'Université de Bordeaux, j'y ai contribué à la calibration d'un modèle d'EDO de l'activité mitochondriale sur des données expérimentales.",
-      "Par le passé j'ai effectué des études de mathématiques fondamentales à l'université de Bordeaux, j'ai éffectué en suivant reconversion professionelle et j'ai choisi la pâtisserie : CAP, mention complémentaire, puis chef de partie au restaurant Le 7 de La Cité du Vin. Un métier de précision, de processus et de sang-froid.",
+      "Par le passé j'ai effectué des études de mathématiques fondamentales à l'université de Bordeaux, j'ai ensuite effectué une reconversion professionnelle et j'ai choisi la pâtisserie : CAP, mention complémentaire, puis chef de partie au restaurant Le 7 de La Cité du Vin. Un métier de précision, de processus et de sang-froid.",
     ],
     valuesTitle: "Ce que j'apporte",
     values: [
