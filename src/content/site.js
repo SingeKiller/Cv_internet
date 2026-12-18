@@ -26,7 +26,6 @@ export const site = {
 
 export const links = {
   bertramPaper: "https://www.math.fsu.edu/~bertram/papers/beta/simpleMK.pdf",
-  heatAssignment: asset("ressources/edo_chaleur.pdf"),
   climateRepo: "https://github.com/SingeKiller/stats-climat-bordeaux",
   climateData: "https://www.data.gouv.fr/fr/datasets/donnees-climatologiques-de-base-quotidiennes/",
 };

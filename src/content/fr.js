@@ -334,10 +334,6 @@ const fr = {
           perspectivesTitle: "Pistes d'amélioration",
           perspectives:
             "Régler les hyperparamètres (population, générations, mutation), réduire l'espace de recherche en fixant les paramètres peu influents, partir de meilleures initialisations.",
-          reportRequestLabel: "Demander le rapport par e-mail",
-          reportRequestSubject: "Demande du rapport du projet de calibration mitochondriale",
-          reportRequestBody:
-            "Bonjour,\n\nJe souhaiterais recevoir le rapport détaillé du projet de calibration mitochondriale.\n\nMerci par avance.",
           paperLink: "Article de Bertram et al. (2006)",
         },
       },
@@ -376,7 +372,7 @@ const fr = {
         media: "heat",
         mediaAlt: "Interface SFML de simulation de l'équation de la chaleur 1D : panneau de paramètres et courbe de température en cloche.",
         videoLabel: "Vidéo de démonstration de la simulation",
-        links: [{ label: "Sujet du devoir (PDF)", href: "heatAssignment" }],
+        links: [],
       },
       {
         id: "cthulhu",

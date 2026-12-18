@@ -334,10 +334,6 @@ const en = {
           perspectivesTitle: "Next steps",
           perspectives:
             "Tune the hyperparameters (population, generations, mutation), shrink the search space by fixing low-sensitivity parameters, start from better initial guesses.",
-          reportRequestLabel: "Request the report by email",
-          reportRequestSubject: "Request for the mitochondrial calibration project report",
-          reportRequestBody:
-            "Hello,\n\nI would like to receive the detailed report for the mitochondrial calibration project.\n\nThank you.",
           paperLink: "Bertram et al. (2006) paper",
         },
       },
@@ -376,7 +372,7 @@ const en = {
         media: "heat",
         mediaAlt: "SFML interface simulating the 1D heat equation: parameter panel and bell-shaped temperature curve.",
         videoLabel: "Demo video of the simulation",
-        links: [{ label: "Assignment brief (PDF, in French)", href: "heatAssignment" }],
+        links: [],
       },
       {
         id: "cthulhu",
